@@ -62,16 +62,17 @@
 			</div>
 			<div id="lead-text">
 				<h1>Amy Pajak</h1>
-				<p id="lead-role">Master's Student &amp; Research Assistant <span class="at">·</span> GRASP Lab, University of Pennsylvania</p>
+				<p id="lead-role">Master's Student <span class="at">·</span> GRASP Lab, University of Pennsylvania</p>
 				<p>
 					Hi! I'm Amy 👋
 					I'm a master's student in Robotics at the
 					University of Pennsylvania, supported by the
 					<a href="https://www.thouronaward.org/the-award/" target="_blank" rel="noopener noreferrer">Thouron Award</a>,
-					a full merit-based scholarship for graduate study. I'm currently working as a Research Assistant in the
-					<a href="https://www.grasp.upenn.edu/" target="_blank" rel="noopener noreferrer">GRASP Lab</a>,
-					and a member of the Lifelong Machine Learning Research Group led by <a href="https://www.seas.upenn.edu/~eeaton/" target="_blank" rel="noopener noreferrer">Eric Eaton</a> where my research centres on continual&nbsp;/&nbsp;lifelong learning and embodied AI -
-					building agents that keep learning over time and can generalize across new tasks.
+					a full merit-based scholarship for graduate study. I'm a member of the
+					<a href="https://www.grasp.upenn.edu/" target="_blank" rel="noopener noreferrer">GRASP Lab</a>
+					and the Lifelong Machine Learning Research Group led by <a href="https://www.seas.upenn.edu/~eeaton/" target="_blank" rel="noopener noreferrer">Eric Eaton</a>. For my master's thesis,
+					advised by <a href="https://www.seas.upenn.edu/~dineshj/" target="_blank" rel="noopener noreferrer">Dinesh Jayaraman</a> and <a href="https://www.seas.upenn.edu/~eeaton/" target="_blank" rel="noopener noreferrer">Eric Eaton</a>,
+					I'm working on adaptive skill orchestration for  quadrupeds.
 				</p>
 				<p>
 					Previously I was a Machine Learning Engineer at Meta&nbsp;(WhatsApp) and a Research Engineer
@@ -79,7 +80,7 @@
 					Intelligence and Computer Science from the University of Birmingham.
 				</p>
 				<div class="lead-links">
-					<a href="https://drive.google.com/file/d/1LW6MoSeUUCQQUBaB-TI7MSazhtL_LUnt/view?usp=sharing" target="_blank" rel="noopener"><i class="fa fa-file-text-o" aria-hidden="true"></i> CV</a>
+					<a href="https://drive.google.com/file/d/1qvmGBMNkxAuM3vIx-OvWWc8Sh2IheaSh/view?usp=sharing" target="_blank" rel="noopener"><i class="fa fa-file-text-o" aria-hidden="true"></i> CV</a>
 					<a href="https://scholar.google.com/citations?user=zDApYJgAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener"><img src="images/site/google-scholar.svg" alt="" class="scholar-icon"> Scholar</a>
 					<a href="https://github.com/amysen" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a>
 					<a href="https://www.linkedin.com/in/amypajak/" target="_blank" rel="noopener"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
@@ -97,7 +98,7 @@
 			<p>
 				I work on machine learning for agents that act in the world and keep learning over time.
 				My interests span continual&nbsp;/&nbsp;lifelong learning, reinforcement learning, and embodied AI -
-				and I enjoy turning recent research into working systems on real and simulated robots.
+				and I enjoy turning research into working systems on real and simulated robots.
 			</p>
 			<ul class="research-areas">
 				<li>Continual &amp; Lifelong Learning<span>Learning over time without catastrophic forgetting.</span></li>
@@ -125,7 +126,7 @@
 						</div>
 					</div>
 					<div class="pub-demo-wrap">
-						<video class="pub-demo" src="images/publications/artifacts-memory/dynamic.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Demo from the paper"></video>
+						<video class="pub-demo" data-src="images/publications/artifacts-memory/dynamic.mp4" muted loop playsinline preload="none" aria-label="Demo from the paper"></video>
 					</div>
 				</li>
 				<li class="pub pub-has-demo">
@@ -168,46 +169,98 @@
 		<div class="wrap">
 			<h2 class="section-title">Recent Projects</h2>
 			<div class="proj-entry">
-				<p class="pub-title">RoboRacer Autonomous Racing <span class="pub-badge">In Progress</span></p>
-				<p class="pub-venue">University of Pennsylvania &middot; ESE&nbsp;6150</p>
-				<p>
-					Building a 1/10-scale autonomous race car and its ROS&nbsp;2 autonomy stack, from low-level vehicle
-					control through localization, planning, and high-speed autonomous racing on the
-					<a href="https://roboracer.ai/" target="_blank" rel="noopener">RoboRacer</a> platform. Implemented
-					LiDAR-based perception and localization, autonomous wall following, SLAM, Pure Pursuit, motion planning,
-					and model-predictive control, with algorithms tested first in simulation and then deployed to the
-					physical car.
-				</p>
-				<p>
-					Currently developing racing algorithms for progressively more challenging head-to-head competitions,
-					with a final project to follow.
-					<!-- TODO: once decided, describe the final-project topic here -->
-				</p>
-				<ul class="proj-tags" aria-label="Technologies">
-					<li>ROS 2</li>
-					<li>C++</li>
-					<li>Python</li>
-					<li>LiDAR</li>
-					<li>SLAM</li>
-					<li>Foxglove</li>
-					<li>Autonomous Racing</li>
-				</ul>
+				<p class="pub-title">RoboRacer: Multi-Vehicle Autonomous Racing <span class="pub-badge">1st Place</span></p>
+				<p class="pub-venue">University of Pennsylvania &middot; ESE&nbsp;6150 &middot; Fall 2026 &middot; taught by Prof. <a href="https://xlab.upenn.edu/team/rahul/" target="_blank" rel="noopener">Rahul Mangharam</a></p>
+				<div class="proj-split">
+					<div class="proj-split-text">
+						<p>
+							Built a 1/10-scale autonomous race car and its ROS&nbsp;2 autonomy stack on the
+							<a href="https://roboracer.ai/news/ese-6150-fall-2026" target="_blank" rel="noopener">RoboRacer</a> platform, from low-level vehicle
+							control through LiDAR-based localization, SLAM, Pure Pursuit, and motion planning, with algorithms
+							tested first in simulation and then deployed to the physical car.
+						</p>
+						<p>
+							For the final head-to-head races, our team developed a GPU-accelerated Model Predictive Path Integral
+							(MPPI) controller in C++ and CUDA, combining a dynamic bicycle model with learned residual dynamics,
+							LiDAR-based opponent tracking, trajectory prediction, and adaptive following and overtaking strategies.
+							We placed <strong>1st out of 14 teams</strong>, winning the grand final.
+						</p>
+						<ul class="proj-tags" aria-label="Technologies">
+							<li>ROS 2</li>
+							<li>C++</li>
+							<li>CUDA</li>
+							<li>MPPI</li>
+							<li>LiDAR</li>
+							<li>SLAM</li>
+							<li>Autonomous Racing</li>
+						</ul>
+					</div>
+					<div class="proj-media proj-side">
+						<figure>
+							<video data-src="images/projects/roboracer/birdseye_drifting_web.mp4" muted loop playsinline preload="none" aria-label="Bird's-eye view of the RoboRacer car racing in Levine Hall, with its live trajectory on a laptop"></video>
+							<figcaption>Bird&rsquo;s-eye view</figcaption>
+						</figure>
+					</div>
+				</div>
 				<div class="proj-media cols-2">
 					<figure>
-						<video src="images/projects/roboracer/real_levine.mp4" autoplay muted loop playsinline preload="metadata" aria-label="RoboRacer car driving autonomously around the Levine Hall track"></video>
+						<video data-src="images/projects/roboracer/real_levine.mp4" muted loop playsinline preload="none" aria-label="RoboRacer car driving autonomously around the Levine Hall track"></video>
 						<figcaption>Autonomous laps in Levine Hall</figcaption>
 					</figure>
 					<figure>
-						<video src="images/projects/roboracer/foxglove_waypoints.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Foxglove visualisation of waypoint tracking with speed and steering plots"></video>
+						<video data-src="images/projects/roboracer/foxglove_waypoints.mp4" muted loop playsinline preload="none" aria-label="Foxglove visualisation of waypoint tracking with speed and steering plots"></video>
 						<figcaption>Waypoint tracking in simulation</figcaption>
 					</figure>
 				</div>
 			</div>
 			<div class="proj-entry">
-				<p class="pub-title">ETH Robotics Summer School 2026 &mdash; Search &amp; Rescue Challenge <span class="pub-badge">1st Place</span></p>
-				<p class="pub-venue">ETH Z&uuml;rich &middot; led by Prof. Marco Hutter and Dr. C&eacute;sar Cadena</p>
+				<p class="pub-title">Autonomous Pick-and-Place Challenge <span class="pub-badge">2nd Place</span></p>
+				<p class="pub-venue">University of Pennsylvania &middot; MEAM&nbsp;5200 Intro to Robotics &middot; Fall 2026 &middot; taught by Prof. <a href="https://www.seas.upenn.edu/~rhollada/" target="_blank" rel="noopener">Rachel Holladay</a></p>
 				<p>
-					Selected participant in the <a href="https://robotics-summerschool.ethz.ch/" target="_blank" rel="noopener">ETH Robotics Summer School</a>,
+					Final project for MEAM&nbsp;5200, in which teams programmed a Franka Panda arm to autonomously detect,
+					grasp, and stack blocks in a head-to-head competition. The arena combined static blocks placed on a
+					platform with dynamic blocks moving on a rotating turntable, and teams scored points for the blocks
+					they stacked on their goal platform within the time limit.
+				</p>
+				<p>
+					Our team developed the full pipeline from vision-based block pose estimation to grasp selection and
+					motion planning, tested in simulation and then on the real robot. We placed
+					<strong>2nd out of 19 teams</strong> in the final competition, grasping and stacking both stationary and moving blocks.
+				</p>
+				<ul class="proj-tags" aria-label="Technologies">
+					<li>Python</li>
+					<li>ROS</li>
+					<li>Franka Panda</li>
+					<li>Kinematics</li>
+					<li>Motion Planning</li>
+					<li>Manipulation</li>
+				</ul>
+				<div class="proj-media cols-2 proj-tall">
+					<figure>
+						<video data-src="images/projects/intro_to_robo/3_stack_arm.mp4" muted loop playsinline preload="none" aria-label="Franka Panda arm stacking blocks during the final competition"></video>
+						<figcaption>Stacking blocks in the final competition</figcaption>
+					</figure>
+					<figure>
+						<video data-src="images/projects/intro_to_robo/meam520_static_stack_arm.mp4" muted loop playsinline preload="none" aria-label="Simulated Franka Panda stacking static blocks"></video>
+						<figcaption>Static block stacking in simulation</figcaption>
+					</figure>
+				</div>
+				<div class="proj-media cols-2 proj-wide-left">
+					<figure>
+						<img src="images/projects/intro_to_robo/arena.png" alt="Competition arena layout with static blocks, dynamic blocks on a turntable, and goal platforms" loading="lazy">
+						<figcaption>Competition arena</figcaption>
+					</figure>
+					<figure>
+						<img class="proj-doc" src="images/projects/intro_to_robo/certificate_web.jpg" alt="MEAM 5200 Pick-and-Place Challenge final competition runner-up certificate" loading="lazy">
+						<figcaption>Runner-up certificate</figcaption>
+					</figure>
+				</div>
+			</div>
+			<div class="proj-entry">
+				<p class="pub-title">ETH Robotics Summer School 2026 &mdash; Search &amp; Rescue Challenge <span class="pub-badge">1st Place</span></p>
+				<p class="pub-venue">ETH Z&uuml;rich &middot; led by Prof. <a href="https://scholar.google.com/citations?user=DO3quJYAAAAJ&hl=en" target="_blank" rel="noopener">Marco Hutter</a> and Dr. <a href="https://scholar.google.com/citations?user=aOns5HQAAAAJ&hl=en" target="_blank" rel="noopener">Cesar Cadena</a></p>
+				<p>
+					Selected participant in the <a href="https://robotx.ethz.ch/education/summer-school.html" target="_blank" rel="noopener">ETH Robotics Summer School</a>,
 					focused on deploying autonomous robots in challenging real-world environments &mdash; with lectures in robot
 					perception, state estimation, SLAM, navigation, planning, exploration, and autonomous decision-making,
 					and extensive testing on rough-terrain robotic platforms.
@@ -220,11 +273,11 @@
 				</p>
 				<div class="proj-media">
 					<figure>
-						<video src="images/projects/eth-robotics-summer-school/unitree_a2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Unitree A2 quadruped demo"></video>
+						<video data-src="images/projects/eth-robotics-summer-school/unitree_a2.mp4" muted loop playsinline preload="none" aria-label="Unitree A2 quadruped demo"></video>
 						<figcaption>Unitree A2 in the field</figcaption>
 					</figure>
 					<figure>
-						<video src="images/projects/eth-robotics-summer-school/in_maze_faster.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Autonomous maze exploration"></video>
+						<video data-src="images/projects/eth-robotics-summer-school/in_maze_faster.mp4" muted loop playsinline preload="none" aria-label="Autonomous maze exploration"></video>
 						<figcaption>Autonomous exploration</figcaption>
 					</figure>
 					<figure>
@@ -246,17 +299,21 @@
 			<h2 class="section-title">Experience</h2>
 
 			<div class="entry">
-				<div class="entry-date">May 2026 &ndash; Present</div>
+				<div class="entry-date">May &ndash; Nov 2026</div>
 				<div class="entry-body">
 					<h3>University of Pennsylvania &mdash; GRASP Lab</h3> <span class="role">&mdash; Research Assistant</span>
 					<p>
-						Robotics research in the <a href="https://www.grasp.upenn.edu/" target="_blank" rel="noopener">GRASP Laboratory</a>
+						Robotic perception and autonomy in the <a href="https://www.grasp.upenn.edu/" target="_blank" rel="noopener">GRASP Laboratory</a>
 						for the <a href="https://triagechallenge.darpa.mil/" target="_blank" rel="noopener">DARPA Triage Challenge</a>,
-						advancing autonomous robotic search and triage in simulated mass-casualty incidents.
+						advancing autonomous robotic search and triage in simulated mass-casualty incidents. Advised by
+						Prof. <a href="https://www.cis.upenn.edu/~cjtaylor/" target="_blank" rel="noopener">Camillo J. Taylor</a> and Prof. <a href="https://www.seas.upenn.edu/~eeaton/" target="_blank" rel="noopener">Eric Eaton</a>.
 					</p>
 					<ul>
-						<li>Develop, implement, and evaluate algorithms for robot perception, reasoning, learning, autonomy, and control, integrating them with the lab's multi-robot fleet.</li>
-						<li>Design and run scientific experiments for evaluations.</li>
+						<li>Developed a ROS&nbsp;2 casualty assessment pipeline for Boston Dynamics Spot, integrating YOLO, skeletal keypoint estimation, and RGB, depth, and thermal imagery.</li>
+						<li>Implemented depth-independent casualty localization via skeletal keypoints and ground-plane projection, with confidence filtering and uncertainty-aware detection association.</li>
+						<li>Developed adaptive viewpoint selection based on posture, injury visibility, and time constraints, coordinating navigation and arm positioning via closed-loop visual servoing.</li>
+						<li>Implemented geometry-aware safety constraints, empirical motion-cost estimates, and fallbacks for perception and navigation failures.</li>
+						<li>Supported field data collection and vision-language model (VLM) evaluation for casualty assessment.</li>
 					</ul>
 				</div>
 			</div>
@@ -324,7 +381,7 @@
 					<ul>
 						<li>Concentration in Artificial Intelligence.</li>
 						<li>Thouron Award scholar, Wharton Graduate Rowing Crew, Neurotech@Penn</li>
-						<li>Graduate Research Assistant in the GRASP Lab.</li>
+						<li>Master&rsquo;s thesis in the GRASP Lab on adaptive skill orchestration for human-following quadrupeds, advised by Prof. <a href="https://www.seas.upenn.edu/~dineshj/" target="_blank" rel="noopener">Dinesh Jayaraman</a> and Prof. <a href="https://www.seas.upenn.edu/~eeaton/" target="_blank" rel="noopener">Eric Eaton</a>.</li>
 					</ul>
 				</div>
 			</div>
@@ -414,6 +471,40 @@
 		})();
 	</script>
 
+	<!-- Load and play videos only when they are near the viewport; pause them when scrolled away -->
+	<script>
+		(function () {
+			var vids = document.querySelectorAll('video[data-src]');
+			function load(v) {
+				if (!v.getAttribute('src')) v.src = v.getAttribute('data-src');
+			}
+			if (!('IntersectionObserver' in window)) {
+				vids.forEach(function (v) { load(v); v.autoplay = true; v.play(); });
+				return;
+			}
+			// start fetching a little before a video scrolls into view
+			var loader = new IntersectionObserver(function (entries) {
+				entries.forEach(function (e) {
+					if (e.isIntersecting) { load(e.target); loader.unobserve(e.target); }
+				});
+			}, { rootMargin: '300px 0px' });
+			// play while (partly) on screen, pause otherwise
+			var player = new IntersectionObserver(function (entries) {
+				entries.forEach(function (e) {
+					var v = e.target;
+					if (e.isIntersecting) {
+						load(v);
+						var p = v.play();
+						if (p && p.catch) p.catch(function () {});
+					} else {
+						v.pause();
+					}
+				});
+			}, { threshold: 0.25 });
+			vids.forEach(function (v) { loader.observe(v); player.observe(v); });
+		})();
+	</script>
+
 	<!-- In-page lightbox for project media -->
 	<div class="media-lightbox" id="media-lightbox" aria-hidden="true">
 		<span class="media-lightbox-close" aria-label="Close">&times;</span>
@@ -436,7 +527,7 @@
 					var big;
 					if (src.tagName === 'VIDEO') {
 						big = document.createElement('video');
-						big.src = src.getAttribute('src');
+						big.src = src.getAttribute('src') || src.getAttribute('data-src');
 						big.controls = true;
 						big.autoplay = true;
 						big.muted = true;
